@@ -1,0 +1,4 @@
+allowBuilds:
+  cypress: set this to true or false
+minimumReleaseAgeExclude:
+  - cypress@16.6.0
